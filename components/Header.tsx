@@ -6,6 +6,23 @@ import { navigationLinks } from '@/lib/data/navigation'
 import { SITE_CONFIG } from '@/lib/constants'
 
 export default function Header() {
+  const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+    // If it's a hash link (starts with #)
+    if (href.startsWith('#')) {
+      e.preventDefault()
+      const targetId = href.substring(1)
+      const element = document.getElementById(targetId)
+      
+      if (element) {
+        element.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start',
+        })
+      }
+    }
+    // If it's home link (/), let it navigate normally
+  }
+
   return (
     <motion.header
       initial={{ y: -100, opacity: 0 }}
@@ -31,11 +48,34 @@ export default function Header() {
             <a
               key={link.href}
               href={link.href}
-              className={`text-black hover:text-gray-600 transition-colors ${
-                index === 0 ? 'border-b-2 border-black pb-1' : ''
+              onClick={(e) => handleNavClick(e, link.href)}
+              className={`text-black hover:text-gray-600 transition-all flex items-center gap-1 group ${
+                index === 0 
+                  ? 'border-b-2 border-black pb-1' 
+                  : 'hover:border-b-2 hover:border-black hover:pb-1'
               }`}
             >
               {link.label}
+              <span className={`inline-block transition-opacity ${
+                index === 0 ? 'opacity-100' : 'opacity-0 group-hover:opacity-100'
+              }`}>
+                <svg 
+                  width="10" 
+                  height="10" 
+                  viewBox="0 0 12 12" 
+                  fill="none" 
+                  xmlns="http://www.w3.org/2000/svg"
+                  className="inline-block"
+                >
+                  <path 
+                    d="M2 10L10 2M10 2H4M10 2V8" 
+                    stroke="currentColor" 
+                    strokeWidth="1.5" 
+                    strokeLinecap="round" 
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </span>
             </a>
           ))}
         </nav>

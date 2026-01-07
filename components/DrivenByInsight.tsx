@@ -1,9 +1,27 @@
+'use client'
+
+import { useState, useRef } from 'react'
 import Image from 'next/image'
 import Container from './Container'
 
 export default function DrivenByInsight() {
+  const [isPlaying, setIsPlaying] = useState(false)
+  const videoRef = useRef<HTMLVideoElement>(null)
+
+  const handlePlay = () => {
+    setIsPlaying(true)
+    videoRef.current?.play()
+  }
+
+  const handleVideoPlay = () => {
+    setIsPlaying(true)
+  }
+
+  const handleVideoPause = () => {
+    setIsPlaying(false)
+  }
   return (
-    <section className="bg-white px-6 sm:px-8 py-12 sm:py-16 lg:py-24">
+    <section className="bg-white px-6 sm:px-8   pb-12">
       <Container>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start">
           {/* Left Column - Text Content */}
@@ -13,13 +31,13 @@ export default function DrivenByInsight() {
               <p className="text-sm text-gray-500">About Copora</p>
               
               {/* Main Heading - Two lines */}
-              <h2 className="text-4xl sm:text-3xl lg:text-5xl font-bold text-gray-800 leading-tight">
+              <h2 className="text-4xl sm:text-3xl lg:text-5xl font-normal text-gray-800 leading-tight">
                 <span className="block">Driven by insight.</span>
                 <span className="block">Focused on results.</span>
               </h2>
               
               {/* Description */}
-              <p className="text-base sm:text-lg text-gray-700 leading-relaxed">
+              <p className="text-base sm:text-lg text-gray-500 leading-relaxed w-[650px]">
                 We provide tailored consulting solutions to help businesses overcome challenges, seize opportunities, and achieve sustainable growth.
               </p>
               
@@ -29,20 +47,47 @@ export default function DrivenByInsight() {
               </button>
             </div>
 
-            {/* Video Thumbnail - At bottom of section */}
+            {/* Video Player - At bottom of section */}
             <div className="mt-auto pt-8 lg:pt-12">
               <div className="relative w-48 h-32 rounded-lg overflow-hidden shadow-lg">
-                <Image
-                  src="https://images.unsplash.com/photo-1557804506-669a67965ba0?w=400&h=300&fit=crop"
-                  alt="Video thumbnail"
-                  fill
-                  className="object-cover brightness-75"
-                />
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg">
-                    <p className="text-white text-sm font-medium">Play reel</p>
+                <video
+                  ref={videoRef}
+                  className="w-full h-full object-cover"
+                  autoPlay
+                  controls
+                  playsInline
+                  muted
+                  loop
+                  poster="https://images.unsplash.com/photo-1557804506-669a67965ba0?w=400&h=300&fit=crop"
+                  onPlay={handleVideoPlay}
+                  onPause={handleVideoPause}
+                  onEnded={handleVideoPause}
+                >
+                  <source src="https://copora-wbs.webflow.io/#" type="video/mp4" />
+                  <source src="https://copora-wbs.webflow.io/#" type="video/webm" />
+                  Your browser does not support the video tag.
+                </video>
+                {/* Overlay with Play reel text - hidden when video is playing */}
+                {!isPlaying && (
+                  <div className="absolute inset-0 flex items-center justify-center bg-black/20">
+                    <button
+                      onClick={handlePlay}
+                      className="flex flex-col items-center gap-2 cursor-pointer hover:opacity-90 transition-opacity"
+                    >
+                      <div className="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-lg">
+                        <p className="text-white text-sm font-medium">Play reel</p>
+                      </div>
+                      {/* Play icon */}
+                      <svg
+                        className="w-8 h-8 text-white"
+                        fill="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path d="M8 5v14l11-7z" />
+                      </svg>
+                    </button>
                   </div>
-                </div>
+                )}
               </div>
             </div>
           </div>

@@ -40,7 +40,7 @@ export default function Hero() {
             <div className="pt-32 lg:pt-52 flex flex-col sm:flex-row gap-8 sm:gap-12 items-start justify-start min-h-[200px] lg:min-h-[250px]">
               {/* Awards Section - Left */}
               <div className="flex-1 flex flex-col justify-center pt-10">
-                <p className="text-base lg:text-lg  text-gray-500 mb-2">Firm of the Year 2025</p>
+                <p className="text-base lg:text-sm  text-gray-500 mb-2">Firm of the Year 2025</p>
                 <p className="text-xs lg:text-sm text-black/80 leading-relaxed">
                   Helping businesses thrive by providing expert guidance in business planning.
                 </p>
@@ -49,22 +49,32 @@ export default function Hero() {
               {/* Location Section - Right */}
               <div className="flex-1 flex flex-col justify-center ">
                 <p className="text-xs lg:text-sm text-black font-medium mb-3">Based in</p>
-                <div className="flex items-center gap-3">
-                  <div className="relative w-20 h-20 sm:w-20 sm:h-20 rounded-lg overflow-hidden shadow-sm">
-                    <Image
-                      src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=200&h=200&fit=crop"
-                      alt="Dubai"
-                      fill
-                      className="object-cover"
-                    />
+                <div className="flex items-start gap-3">
+                  <div className="group relative">
+                    <div className="relative w-20 h-20 sm:w-20 sm:h-20 rounded-lg overflow-hidden shadow-sm">
+                      <Image
+                        src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=200&h=200&fit=crop"
+                        alt="Dubai"
+                        fill
+                        className="object-cover transition-transform duration-300 group-hover:scale-105"
+                      />
+                    </div>
+                    <p className="absolute top-full left-1/2 transform -translate-x-1/2 mt-2 text-xs text-black font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap">
+                      Dubai
+                    </p>
                   </div>
-                  <div className="relative w-20 h-20 sm:w-20 sm:h-20 rounded-lg overflow-hidden shadow-sm">
-                    <Image
-                      src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=200&h=200&fit=crop"
-                      alt="Paris"
-                      fill
-                      className="object-cover"
-                    />
+                  <div className="group relative">
+                    <div className="relative w-20 h-20 sm:w-20 sm:h-20 rounded-lg overflow-hidden shadow-sm">
+                      <Image
+                        src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=200&h=200&fit=crop"
+                        alt="Paris"
+                        fill
+                        className="object-cover transition-transform duration-300 group-hover:scale-105"
+                      />
+                    </div>
+                    <p className="absolute top-full left-1/2 transform -translate-x-1/2 mt-2 text-xs text-black font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap">
+                      Paris
+                    </p>
                   </div>
                 </div>
               </div>
@@ -126,7 +136,7 @@ export default function Hero() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.8 }}
-              className="relative rounded-xl overflow-hidden shadow-lg col-span-2 row-span-3 h-full"
+              className="relative rounded-xl overflow-hidden shadow-lg col-span-2 row-span-3 h-full bg-gradient-to-br from-gray-100 via-gray-50 to-gray-200"
             >
               <Image
                 src="/hero-image-04.jpg"
@@ -136,8 +146,8 @@ export default function Hero() {
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
               {/* Overlay Text - Centered at top */}
-              <div className="absolute top-4 left-1/2 transform -translate-x-1/2 bg-white/95 backdrop-blur-sm px-4 py-2 rounded-lg shadow-md">
-                <p className="text-sm font-medium text-black text-center">Build a business growth</p>
+              <div className="absolute top-4 left-1/2 transform -translate-x-1/2 bg-white/50 backdrop-blur-sm px-4 py-2 rounded-lg shadow-md">
+                <p className="text-sm font-medium text-black text-center whitespace-nowrap">Build a business growth</p>
               </div>
             </motion.div>
           </motion.div>

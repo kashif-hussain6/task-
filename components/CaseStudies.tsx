@@ -3,12 +3,12 @@ import Container from './Container'
 
 export default function CaseStudies() {
   return (
-    <section id="case-studies" className="bg-white px-6 sm:px-8 py-12 sm:py-16 lg:py-24">
+    <section id="case-studies" className="bg-white px-6 sm:px-8 py-12 sm:py-16 lg:pt-24">
       <Container>
         {/* Header Section */}
         <div className="mb-8">
-          <p className="text-sm text-gray-500 mb-2">Our case studies</p>
-          <h2 className="text-4xl sm:text-3xl lg:text-5xl font-bold text-black mb-4">
+          <p className="text-sm text-black mb-2">Our case studies</p>
+          <h2 className="text-4xl sm:text-3xl lg:text-5xl font-normal text-black   mb-4">
             Featured case study
           </h2>
           <p className="text-base sm:text-lg text-gray-600 max-w-2xl">
@@ -25,10 +25,10 @@ export default function CaseStudies() {
             className="object-cover"
             sizes="(max-width: 768px) 100vw, 100vw"
           />
-          {/* White overlay at bottom - full width */}
-          <div className="absolute bottom-0 left-0 right-0 bg-white px-6 py-5 rounded-b-lg shadow-sm">
-            <p className="text-xs text-gray-500 mb-2">Financial</p>
-            <h4 className="text-xl lg:text-2xl font-bold text-black">
+          {/* White overlay at bottom - centered */}
+          <div className="absolute bottom-4 left-4 right-4 bg-white px-6 py-5 rounded-md shadow-sm">
+            <p className="text-xs text-gray-500 mb-2 bg-gray-100 px-2 py-1 rounded-lg w-fit">Financial</p>
+            <h4 className="text-xl lg:text-2xl font-medium text-black">
               Market entry strategy for a fintech startup
             </h4>
           </div>
@@ -37,9 +37,24 @@ export default function CaseStudies() {
         {/* Footer Section */}
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
           <p className="text-sm text-gray-500">Recent case studies</p>
-          <a href="#" className="text-sm text-gray-500 hover:text-gray-700 flex items-center gap-2">
+          <a href="#" className="text-sm text-gray-500 hover:text-gray-700 flex items-center gap-1 group border-b-2 border-gray-500 hover:border-gray-700 pb-1">
             Let&apos;s work together
-            <span className="text-lg">→</span>
+            <svg 
+              width="10" 
+              height="10" 
+              viewBox="0 0 12 12" 
+              fill="none" 
+              xmlns="http://www.w3.org/2000/svg"
+              className="inline-block"
+            >
+              <path 
+                d="M2 10L10 2M10 2H4M10 2V8" 
+                stroke="currentColor" 
+                strokeWidth="1.5" 
+                strokeLinecap="round" 
+                strokeLinejoin="round"
+              />
+            </svg>
           </a>
         </div>
       </Container>

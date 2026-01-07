@@ -18,22 +18,29 @@ export default function ClientLogos() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-center text-gray-800 text-sm font-medium pt-10 mb-14"
+          className="text-center text-gray-500 text-base font-medium pt-10 mb-14"
         >
           Companies who rely on our expertise
         </motion.h2>
 
         {/* Scrolling Logos Marquee */}
-        <div className="overflow-hidden relative w-full -mx-8 px-8">
-          <div className="flex gap-12 items-center animate-scroll" style={{ width: 'max-content' }}>
-            {duplicatedLogos.map((logo, index) => (
-              <div
-                key={`${logo}-${index}`}
-                className="flex-shrink-0 text-gray-800 text-2xl sm:text-3xl font-medium whitespace-nowrap px-4"
-              >
-                {logo}
-              </div>
-            ))}
+        <div className="max-w-4xl mx-auto">
+          <div className="overflow-hidden relative w-full px-8 sm:px-12 lg:px-16">
+            {/* Left fade gradient */}
+            <div className="absolute left-0 top-0 bottom-0 w-16 sm:w-24 lg:w-32 bg-gradient-to-r from-gray-100 to-transparent z-10 pointer-events-none"></div>
+            {/* Right fade gradient */}
+            <div className="absolute right-0 top-0 bottom-0 w-16 sm:w-24 lg:w-32 bg-gradient-to-l from-gray-100 to-transparent z-10 pointer-events-none"></div>
+            
+            <div className="flex gap-12 items-center animate-scroll" style={{ width: 'max-content' }}>
+              {duplicatedLogos.map((logo, index) => (
+                <div
+                  key={`${logo}-${index}`}
+                  className="flex-shrink-0 text-gray-800 text-2xl sm:text-3xl font-medium whitespace-nowrap px-4"
+                >
+                  {logo}
+                </div>
+              ))}
+            </div>
           </div>
         </div>
 

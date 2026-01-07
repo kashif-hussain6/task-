@@ -8,7 +8,7 @@ export default function Testimonials() {
         {/* Header Section */}
         <div className="text-center mb-12">
           <p className="text-sm text-gray-500 mb-2">Testimonials</p>
-          <h2 className="text-4xl sm:text-3xl lg:text-5xl font-bold text-black mb-4">
+          <h2 className="text-4xl sm:text-3xl lg:text-5xl font-medium text-black mb-4">
             Proven impact, shared experiences
           </h2>
           <p className="text-base sm:text-lg text-gray-700 max-w-2xl mx-auto mb-4">

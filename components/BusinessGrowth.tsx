@@ -9,12 +9,12 @@ export default function BusinessGrowth() {
   const [activeStep, setActiveStep] = useState(0)
 
   return (
-    <section className="bg-gray-900 px-6 sm:px-8 py-12 sm:py-16 lg:py-24">
-      <div className="px-4 sm:px-6 lg:px-8">
-        <Container>
+    <section className="bg-black px-6 sm:px-8 py-12 sm:py-16 lg:py-24">
+      <Container>
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 lg:gap-6 items-center">
           {/* Left Column - Image */}
-          <div className="relative h-96 lg:h-[500px] w-full max-w-md rounded-lg overflow-hidden shadow-lg">
+          <div className="relative h-96 lg:h-[550px] w-full max-w-md rounded-lg overflow-hidden shadow-lg">
             <Image
               src="/BusinessGrowth/work-step-01.jpg"
               alt="Office desk setup"
@@ -34,26 +34,26 @@ export default function BusinessGrowth() {
           {/* Right Column - Text Content */}
           <div className="space-y-6 lg:space-y-8">
             {/* Sub-heading */}
-            <p className="text-sm text-gray-400">How we work</p>
+            <p className="text-sm text-gray-400 ">How we work</p>
             
             {/* Main Heading */}
-            <h2 className="text-4xl sm:text-3xl lg:text-5xl font-bold text-white leading-tight">
+            <h2 className="text-4xl sm:text-3xl lg:text-4xl font-bold text-white leading-tight ">
               Smart steps to business growth
             </h2>
             
             {/* Description */}
-            <p className="text-base sm:text-lg text-gray-300 leading-relaxed">
+            <p className="text-sm text-gray-300 leading-relaxed">
               We follow a strategic four-step approach designed to drive measurable results. From deep discovery to ongoing optimization, every step is focused on moving your business forward with clarity, efficiency, and impact.
             </p>
             
             {/* Steps Navigation - Horizontal with spacing */}
-            <div className="pt-4">
-              <div className="flex flex-wrap gap-4 lg:gap-6">
+            <div className="pt-6 lg:pt-28">
+              <div className="flex flex-wrap gap-8 lg:gap-20 w-full">
                 {steps.map((step, index) => (
                   <button
                     key={step.title}
                     onClick={() => setActiveStep(index)}
-                    className={`text-base font-medium transition-colors pb-2 ${
+                    className={`text-base font-medium transition-colors pb-0 ${
                       activeStep === index
                         ? 'text-white border-b-2 border-white'
                         : 'text-gray-400 hover:text-gray-300'
@@ -67,16 +67,16 @@ export default function BusinessGrowth() {
             </div>
             
             {/* Horizontal line after steps */}
-            <div className="border-t border-gray-700"></div>
+            <div className="border-t border-gray-700 -mt-0.5 w-full"></div>
             
             {/* Active Step Description */}
-            <p className="text-base text-gray-300 leading-relaxed pt-4">
+            <p className="text-base text-gray-300 leading-relaxed ">
               {steps[activeStep].description}
             </p>
           </div>
         </div>
-        </Container>
-      </div>
+        </div>
+      </Container>
     </section>
   )
 }

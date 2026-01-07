@@ -8,7 +8,7 @@ const config: Config = {
     './lib/**/*.{js,ts,jsx,tsx,mdx}',
   ],
   safelist: [
-    'max-w-[1440px]', // Ensure Container max-width class is always included
+    'max-w-[1440px]', 
   ],
   theme: {
     extend: {
