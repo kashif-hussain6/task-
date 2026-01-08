@@ -8,7 +8,7 @@ export default function CaseStudies() {
         {/* Header Section */}
         <div className="mb-8">
           <p className="text-sm text-foreground mb-2">Our case studies</p>
-          <h2 className="text-4xl sm:text-3xl lg:text-5xl font-normal text-foreground   mb-4">
+          <h2 className="text-4xl sm:text-3xl lg:text-4xl  text-foreground font-inter font-semibold mb-4">
             Featured case study
           </h2>
           <p className="text-base sm:text-lg text-muted-foreground max-w-2xl">

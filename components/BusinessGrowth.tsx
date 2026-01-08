@@ -34,10 +34,10 @@ export default function BusinessGrowth() {
           {/* Right Column - Text Content */}
           <div className="space-y-6 lg:space-y-8">
             {/* Sub-heading */}
-            <p className="text-sm text-muted-foreground ">How we work</p>
+            <p className="text-sm text-white ">How we work</p>
             
             {/* Main Heading */}
-            <h2 className="text-4xl sm:text-3xl lg:text-4xl font-bold text-primary-foreground leading-tight ">
+            <h2 className="text-4xl sm:text-3xl lg:text-4xl font-bold font-inter text-primary-foreground  ">
               Smart steps to business growth
             </h2>
             

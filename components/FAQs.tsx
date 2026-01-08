@@ -32,7 +32,7 @@ export default function FAQs() {
                     <span className="text-xs text-muted-foreground bg-muted px-3 py-1 rounded-full">
                       {faq.category}
                     </span>
-                    <h3 className="text-xl lg:text-2xl font-bold text-foreground text-left">
+                    <h3 className="text-xl lg:text-2xl font-semibold font-inter text-foreground text-left">
                       {faq.title}
                     </h3>
                   </div>
@@ -63,7 +63,7 @@ export default function FAQs() {
                         {/* Footer with Stats Bar and Button - At the bottom */}
                         <div className="bg-secondary px-4 py-3 rounded-lg flex items-center justify-between w-full mt-auto transition-all duration-700">
                           <p className="text-sm text-muted-foreground">
-                            {faq.stat.label} <span className="font-bold text-foreground">{faq.stat.value}</span>
+                            {faq.stat.label} <span className=" font-inter text-foreground">{faq.stat.value}</span>
                           </p>
                           <Button variant="primary" size="sm" className="ml-4">
                             See detail

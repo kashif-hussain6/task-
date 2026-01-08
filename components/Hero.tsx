@@ -18,7 +18,7 @@ export default function Hero() {
             className="space-y-6 lg:space-y-8"
           >
             {/* Main Heading */}
-            <h3 className="text-4xl sm:text-3xl lg:text-5xl font-normal text-foreground tracking-widest">
+            <h3 className="text-4xl sm:text-3xl lg:text-5xl font-semibold text-foreground  font-inter">
               <span className="block mb-2">Driving business growth</span>
               <span className="block">through expert strategy</span>
             </h3> 

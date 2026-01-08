@@ -17,7 +17,7 @@ export default function Services() {
           className="text-center mb-12"
         >
           <p className="text-sm text-muted-foreground mb-2">What we offer</p>
-          <h2 className="text-4xl lg:text-5xl font-normal text-foreground mb-4">
+          <h2 className="text-4xl lg:text-5xl font-inter font-semibold mb-4">
             Our core consulting services
           </h2>
           <p className="text-lg text-muted-foreground max-w-xl mx-auto mb-4">

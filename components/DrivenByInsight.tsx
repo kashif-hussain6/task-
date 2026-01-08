@@ -32,8 +32,8 @@ export default function DrivenByInsight() {
               <p className="text-sm text-muted-foreground">About Copora</p>
               
               {/* Main Heading - Two lines */}
-              <h2 className="text-4xl sm:text-3xl lg:text-5xl font-normal text-foreground leading-tight">
-                <span className="block">Driven by insight.</span>
+              <h2 className="text-4xl sm:text-3xl lg:text-5xl  text-foreground leading-tight font-inter font-medium">
+                <span className="block ">Driven by insight.</span>
                 <span className="block">Focused on results.</span>
               </h2>
               
