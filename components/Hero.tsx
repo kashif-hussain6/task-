@@ -6,7 +6,7 @@ import Container from './Container'
 
 export default function Hero() {
   return (
-    <section className="bg-white px-6 sm:px-8 py-12 sm:py-16 lg:py-24">
+    <section className="bg-background px-6 sm:px-8 py-12 sm:py-16 lg:py-24">
       <Container>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start">
           {/* Left Column - Text Content */}
@@ -17,13 +17,13 @@ export default function Hero() {
             className="space-y-6 lg:space-y-8"
           >
             {/* Main Heading */}
-            <h3 className="text-4xl sm:text-3xl lg:text-5xl font-normal text-black tracking-widest">
+            <h3 className="text-4xl sm:text-3xl lg:text-5xl font-normal text-foreground tracking-widest">
               <span className="block mb-2">Driving business growth</span>
               <span className="block">through expert strategy</span>
             </h3> 
             
             {/* Description */}
-            <p className="text-sm sm:text-base lg:text-lg text-gray-500 leading-relaxed">
+            <p className="text-sm sm:text-base lg:text-lg text-muted-foreground leading-relaxed">
             Unlock your company’s full potential with expert guidance, tailored solutions, and proven results from our seasoned consultants.
             </p>
             
@@ -31,7 +31,7 @@ export default function Hero() {
             <motion.button
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              className="bg-black text-white px-10 py-5 rounded-lg text-base font-medium transition-all"
+              className="bg-primary text-primary-foreground px-10 py-5 rounded-lg text-base font-medium transition-all"
             >
               See all case studies
             </motion.button>
@@ -40,15 +40,15 @@ export default function Hero() {
             <div className="pt-32 lg:pt-52 flex flex-col sm:flex-row gap-8 sm:gap-12 items-start justify-start min-h-[200px] lg:min-h-[250px]">
               {/* Awards Section - Left */}
               <div className="flex-1 flex flex-col justify-center pt-10">
-                <p className="text-base lg:text-sm  text-gray-500 mb-2">Firm of the Year 2025</p>
-                <p className="text-xs lg:text-sm text-black/80 leading-relaxed">
+                <p className="text-base lg:text-sm  text-muted-foreground mb-2">Firm of the Year 2025</p>
+                <p className="text-xs lg:text-sm text-foreground/80 leading-relaxed">
                   Helping businesses thrive by providing expert guidance in business planning.
                 </p>
               </div>  
               
               {/* Location Section - Right */}
               <div className="flex-1 flex flex-col justify-center ">
-                <p className="text-xs lg:text-sm text-black font-medium mb-3">Based in</p>
+                <p className="text-xs lg:text-sm text-foreground font-medium mb-3">Based in</p>
                 <div className="flex items-start gap-3">
                   <div className="group relative">
                     <div className="relative w-20 h-20 sm:w-20 sm:h-20 rounded-lg overflow-hidden shadow-sm">
@@ -59,7 +59,7 @@ export default function Hero() {
                         className="object-cover transition-transform duration-300 group-hover:scale-105"
                       />
                     </div>
-                    <p className="absolute top-full left-1/2 transform -translate-x-1/2 mt-2 text-xs text-black font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap">
+                    <p className="absolute top-full left-1/2 transform -translate-x-1/2 mt-2 text-xs text-foreground font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap">
                       Dubai
                     </p>
                   </div>
@@ -72,7 +72,7 @@ export default function Hero() {
                         className="object-cover transition-transform duration-300 group-hover:scale-105"
                       />
                     </div>
-                    <p className="absolute top-full left-1/2 transform -translate-x-1/2 mt-2 text-xs text-black font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap">
+                    <p className="absolute top-full left-1/2 transform -translate-x-1/2 mt-2 text-xs text-foreground font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap">
                       Paris
                     </p>
                   </div>
@@ -110,7 +110,7 @@ export default function Hero() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
-              className="bg-gray-900 text-white p-4 lg:p-6 rounded-xl shadow-lg col-span-2 row-span-3 flex flex-col justify-between h-full"
+              className="bg-dark text-dark-foreground p-4 lg:p-6 rounded-xl shadow-lg col-span-2 row-span-3 flex flex-col justify-between h-full"
             >
               <p className="text-sm lg:text-base mb-4 leading-relaxed">
                 &quot;The consultants helped us shape a sustainable HR strategy that emphasized performance, retention, and employee well-being.&quot;
@@ -126,7 +126,7 @@ export default function Hero() {
                 </div>
                 <div>
                   <p className="font-semibold text-sm">Sofia Grant</p>
-                  <p className="text-xs text-gray-300">Director of Strategy</p>
+                  <p className="text-xs text-muted-foreground">Director of Strategy</p>
                 </div>
               </div>
             </motion.div>
@@ -146,8 +146,8 @@ export default function Hero() {
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
               {/* Overlay Text - Centered at top */}
-              <div className="absolute top-4 left-1/2 transform -translate-x-1/2 bg-white/50 backdrop-blur-sm px-4 py-2 rounded-lg shadow-md">
-                <p className="text-sm font-medium text-black text-center whitespace-nowrap">Build a business growth</p>
+              <div className="absolute top-4 left-1/2 transform -translate-x-1/2 bg-background/50 backdrop-blur-sm px-4 py-2 rounded-lg shadow-md">
+                <p className="text-sm font-medium text-foreground text-center whitespace-nowrap">Build a business growth</p>
               </div>
             </motion.div>
           </motion.div>

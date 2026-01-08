@@ -3,8 +3,47 @@
 @tailwind utilities;
 
 :root {
+  /* Base Colors */
   --background: #ffffff;
   --foreground: #000000;
+  
+  /* Primary Colors */
+  --primary: #000000;
+  --primary-foreground: #ffffff;
+  --primary-hover: #1a1a1a;
+  
+  /* Secondary Colors */
+  --secondary: #f3f4f6;
+  --secondary-foreground: #000000;
+  --secondary-hover: #e5e7eb;
+  
+  /* Accent Colors */
+  --accent: #fbbf24; /* yellow-400 for stars */
+  --accent-foreground: #000000;
+  
+  /* Muted Colors */
+  --muted: #f9fafb; /* gray-100 */
+  --muted-foreground: #6b7280; /* gray-500 */
+  
+  /* Border Colors */
+  --border: #e5e7eb; /* gray-200 */
+  --border-dark: #374151; /* gray-700 */
+  
+  /* Dark Theme Colors */
+  --dark: #111827; /* gray-900 */
+  --dark-foreground: #ffffff;
+  --dark-hover: #1f2937; /* gray-800 */
+  
+  /* Animation Durations */
+  --duration-fast: 0.2s;
+  --duration-normal: 0.3s;
+  --duration-slow: 0.6s;
+  --duration-slower: 0.8s;
+  
+  /* Animation Easing */
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
 }
 
 html {
@@ -17,6 +56,7 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
+/* Scroll Animation */
 @keyframes scroll {
   0% {
     transform: translateX(0);
@@ -28,5 +68,67 @@ body {
 
 .animate-scroll {
   animation: scroll 40s linear infinite;
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn var(--duration-slow) var(--ease-out);
+}
+
+/* Slide Up Animation */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-up {
+  animation: slideUp var(--duration-slow) var(--ease-out);
+}
+
+/* Slide Down Animation */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-down {
+  animation: slideDown var(--duration-slow) var(--ease-out);
+}
+
+/* Scale Animation */
+@keyframes scale {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-scale {
+  animation: scale var(--duration-normal) var(--ease-out);
 }
 

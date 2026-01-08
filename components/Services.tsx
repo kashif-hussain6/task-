@@ -7,7 +7,7 @@ import { services } from '@/lib/data/services'
 
 export default function Services() {
   return (
-    <section id="services" className="bg-gray-100 px-8 py-16">
+    <section id="services" className="bg-secondary px-8 py-16">
       <Container>
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -16,11 +16,11 @@ export default function Services() {
           transition={{ duration: 0.6 }}
           className="text-center mb-12"
         >
-          <p className="text-sm text-gray-500 mb-2">What we offer</p>
-          <h2 className="text-4xl lg:text-5xl font-normal text-gray-800 mb-4">
+          <p className="text-sm text-muted-foreground mb-2">What we offer</p>
+          <h2 className="text-4xl lg:text-5xl font-normal text-foreground mb-4">
             Our core consulting services
           </h2>
-          <p className="text-lg text-gray-500 max-w-xl mx-auto mb-4">
+          <p className="text-lg text-muted-foreground max-w-xl mx-auto mb-4">
             We provide tailored consulting solutions to help businesses overcome challenges, seize opportunities, and achieve sustainable growth.
           </p>
 
@@ -51,8 +51,8 @@ export default function Services() {
                   />
                 </motion.div>
                 {/* White overlay with service name at the bottom center */}
-                <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 bg-white px-4 py-3 rounded-lg shadow-sm z-10">
-                  <h3 className="text-base font-medium text-black text-center whitespace-nowrap">
+                <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 bg-background px-4 py-3 rounded-lg shadow-sm z-10">
+                  <h3 className="text-base font-medium text-foreground text-center whitespace-nowrap">
                     {service.title}
                   </h3>
                 </div>

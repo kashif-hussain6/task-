@@ -4,20 +4,20 @@ import { blogPosts } from '@/lib/data/blog'
 
 export default function Blog() {
   return (
-    <section id="blog" className="bg-gray-100 px-6 sm:px-8 py-12 sm:py-16 lg:py-24">
+    <section id="blog" className="bg-secondary px-6 sm:px-8 py-12 sm:py-16 lg:py-24">
       <Container>
         {/* Header Section */}
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-12">
           <div>
-            <p className="text-sm text-gray-500 mb-2">Our blog</p>
-            <h2 className="text-4xl sm:text-3xl lg:text-5xl font-bold text-black mb-4">
+            <p className="text-sm text-muted-foreground mb-2">Our blog</p>
+            <h2 className="text-4xl sm:text-3xl lg:text-5xl font-bold text-foreground mb-4">
               Insights & Ideas
             </h2>
-            <p className="text-base sm:text-lg text-gray-700 max-w-2xl">
+            <p className="text-base sm:text-lg text-foreground max-w-2xl">
               Our blog delivers fresh perspectives on business growth, innovation, leadership, and operational efficiency.
             </p>
           </div>
-          <button className="bg-gray-900 text-white px-6 py-3 rounded-lg text-sm font-medium hover:bg-gray-800 transition-colors whitespace-nowrap">
+          <button className="bg-dark text-dark-foreground px-6 py-3 rounded-lg text-sm font-medium hover:bg-dark-hover transition-colors whitespace-nowrap">
             See all blog
           </button>
         </div>
@@ -27,7 +27,7 @@ export default function Blog() {
           {blogPosts.map((post) => (
             <div
               key={post.title}
-              className="bg-white rounded-lg overflow-hidden shadow-sm"
+              className="bg-background rounded-lg overflow-hidden shadow-sm"
             >
               <div className="flex flex-col sm:flex-row">
                 {/* Image on Left */}
@@ -47,12 +47,12 @@ export default function Blog() {
                 <div className="p-3 sm:p-4 flex flex-col justify-between flex-1 relative">
                   <div>
                     <div className="flex items-center gap-3 mb-2">
-                      <span className="text-xs text-gray-600 bg-gray-100 px-3 py-1 rounded-full">
+                      <span className="text-xs text-muted-foreground bg-muted px-3 py-1 rounded-full">
                         {post.category}
                       </span>
-                      <span className="text-xs text-gray-600">{post.date}</span>
+                      <span className="text-xs text-muted-foreground">{post.date}</span>
                     </div>
-                    <h3 className="text-base lg:text-lg font-bold text-black mb-2">
+                    <h3 className="text-base lg:text-lg font-bold text-foreground mb-2">
                       {post.title}
                     </h3>
                   </div>
@@ -60,7 +60,7 @@ export default function Blog() {
                   {/* Arrow Icon - Diagonal Up Right - Positioned on the right */}
                   <div className="absolute bottom-3 right-3 sm:bottom-4 sm:right-4">
                     <svg 
-                      className="w-3 h-3 text-gray-700" 
+                      className="w-3 h-3 text-foreground" 
                       fill="none" 
                       stroke="currentColor" 
                       viewBox="0 0 24 24"

@@ -28,7 +28,7 @@ export default function Header() {
       initial={{ y: -100, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.6 }}
-      className="bg-white px-8 py-6 relative"
+      className="bg-background px-8 py-6 relative"
     >
       <Container className="flex items-center justify-between">
         {/* Logo */}
@@ -36,10 +36,10 @@ export default function Header() {
           whileHover={{ scale: 1.05 }}
           className="flex items-center gap-2 z-10"
         >
-          <div className="w-8 h-8 bg-black rounded flex items-center justify-center">
-            <div className="w-4 h-4 bg-white rounded-sm"></div>
+          <div className="w-8 h-8 bg-primary rounded flex items-center justify-center">
+            <div className="w-4 h-4 bg-primary-foreground rounded-sm"></div>
           </div>
-          <span className="text-2xl font-bold text-black">{SITE_CONFIG.name}</span>
+          <span className="text-2xl font-bold text-foreground">{SITE_CONFIG.name}</span>
         </motion.div>
 
         {/* Centered Navigation */}
@@ -49,10 +49,10 @@ export default function Header() {
               key={link.href}
               href={link.href}
               onClick={(e) => handleNavClick(e, link.href)}
-              className={`text-black hover:text-gray-600 transition-all flex items-center gap-1 group ${
+              className={`text-foreground hover:text-muted-foreground transition-all flex items-center gap-1 group ${
                 index === 0 
-                  ? 'border-b-2 border-black pb-1' 
-                  : 'hover:border-b-2 hover:border-black hover:pb-1'
+                  ? 'border-b-2 border-primary pb-1' 
+                  : 'hover:border-b-2 hover:border-primary hover:pb-1'
               }`}
             >
               {link.label}
@@ -82,11 +82,11 @@ export default function Header() {
 
         {/* Right side - Phone and CTA */}
         <div className="flex items-center gap-4 lg:gap-6 z-10">
-          <span className="text-black text-sm lg:text-base">{SITE_CONFIG.phoneDisplay}</span>
+          <span className="text-foreground text-sm lg:text-base">{SITE_CONFIG.phoneDisplay}</span>
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="bg-black text-white px-4 lg:px-6 py-2 rounded-lg text-sm lg:text-base whitespace-nowrap"
+            className="bg-primary text-primary-foreground px-4 lg:px-6 py-2 rounded-lg text-sm lg:text-base whitespace-nowrap"
           >
             Contact now
           </motion.button>

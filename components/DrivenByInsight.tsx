@@ -21,28 +21,28 @@ export default function DrivenByInsight() {
     setIsPlaying(false)
   }
   return (
-    <section className="bg-white px-6 sm:px-8   pb-12">
+    <section className="bg-background px-6 sm:px-8   pb-12">
       <Container>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start">
           {/* Left Column - Text Content */}
           <div className="flex flex-col h-full">
             <div className="space-y-6 lg:space-y-8">
               {/* Sub-heading */}
-              <p className="text-sm text-gray-500">About Copora</p>
+              <p className="text-sm text-muted-foreground">About Copora</p>
               
               {/* Main Heading - Two lines */}
-              <h2 className="text-4xl sm:text-3xl lg:text-5xl font-normal text-gray-800 leading-tight">
+              <h2 className="text-4xl sm:text-3xl lg:text-5xl font-normal text-foreground leading-tight">
                 <span className="block">Driven by insight.</span>
                 <span className="block">Focused on results.</span>
               </h2>
               
               {/* Description */}
-              <p className="text-base sm:text-lg text-gray-500 leading-relaxed w-[650px]">
+              <p className="text-base sm:text-lg text-muted-foreground leading-relaxed w-[650px]">
                 We provide tailored consulting solutions to help businesses overcome challenges, seize opportunities, and achieve sustainable growth.
               </p>
               
               {/* CTA Button */}
-              <button className="bg-black text-white px-8 py-4 rounded-lg text-base font-medium transition-all hover:opacity-90">
+              <button className="bg-primary text-primary-foreground px-8 py-4 rounded-lg text-base font-medium transition-all hover:opacity-90">
                 More about us
               </button>
             </div>
