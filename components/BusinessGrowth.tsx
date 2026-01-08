@@ -9,7 +9,7 @@ export default function BusinessGrowth() {
   const [activeStep, setActiveStep] = useState(0)
 
   return (
-    <section className="bg-black px-6 sm:px-8 py-12 sm:py-16 lg:py-24">
+    <section className="bg-primary px-6 sm:px-8 py-12 sm:py-16 lg:py-24">
       <Container>
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 lg:gap-6 items-center">
@@ -23,8 +23,8 @@ export default function BusinessGrowth() {
               sizes="(max-width: 768px) 100vw, 50vw"
             />
             {/* White overlay at bottom */}
-            <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 bg-white px-4 py-3 rounded-lg shadow-sm">
-              <p className="text-xs sm:text-sm text-gray-800 text-center whitespace-nowrap">
+            <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 bg-background px-4 py-3 rounded-lg shadow-sm">
+              <p className="text-xs sm:text-sm text-foreground text-center whitespace-nowrap">
                 Want to know what&apos;s possible?{' '}
                 <span className="underline cursor-pointer font-medium text-blue-600">Get in touch now</span>
               </p>
@@ -34,15 +34,15 @@ export default function BusinessGrowth() {
           {/* Right Column - Text Content */}
           <div className="space-y-6 lg:space-y-8">
             {/* Sub-heading */}
-            <p className="text-sm text-gray-400 ">How we work</p>
+            <p className="text-sm text-white ">How we work</p>
             
             {/* Main Heading */}
-            <h2 className="text-4xl sm:text-3xl lg:text-4xl font-bold text-white leading-tight ">
+            <h2 className="text-4xl sm:text-3xl lg:text-4xl font-bold font-inter text-primary-foreground  ">
               Smart steps to business growth
             </h2>
             
             {/* Description */}
-            <p className="text-sm text-gray-300 leading-relaxed">
+            <p className="text-sm text-muted-foreground leading-relaxed">
               We follow a strategic four-step approach designed to drive measurable results. From deep discovery to ongoing optimization, every step is focused on moving your business forward with clarity, efficiency, and impact.
             </p>
             
@@ -55,8 +55,8 @@ export default function BusinessGrowth() {
                     onClick={() => setActiveStep(index)}
                     className={`text-base font-medium transition-colors pb-0 ${
                       activeStep === index
-                        ? 'text-white border-b-2 border-white'
-                        : 'text-gray-400 hover:text-gray-300'
+                        ? 'text-primary-foreground border-b-2 border-primary-foreground'
+                        : 'text-muted-foreground hover:text-primary-foreground'
                     }`}
                   >
                     {activeStep === index && '• '}
@@ -67,10 +67,10 @@ export default function BusinessGrowth() {
             </div>
             
             {/* Horizontal line after steps */}
-            <div className="border-t border-gray-700 -mt-0.5 w-full"></div>
+            <div className="border-t border-border-dark -mt-0.5 w-full"></div>
             
             {/* Active Step Description */}
-            <p className="text-base text-gray-300 leading-relaxed ">
+            <p className="text-base text-muted-foreground leading-relaxed ">
               {steps[activeStep].description}
             </p>
           </div>

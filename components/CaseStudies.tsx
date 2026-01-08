@@ -3,15 +3,15 @@ import Container from './Container'
 
 export default function CaseStudies() {
   return (
-    <section id="case-studies" className="bg-white px-6 sm:px-8 py-12 sm:py-16 lg:pt-24">
+    <section id="case-studies" className="bg-background px-6 sm:px-8 py-12 sm:py-16 lg:pt-24">
       <Container>
         {/* Header Section */}
         <div className="mb-8">
-          <p className="text-sm text-black mb-2">Our case studies</p>
-          <h2 className="text-4xl sm:text-3xl lg:text-5xl font-normal text-black   mb-4">
+          <p className="text-sm text-foreground mb-2">Our case studies</p>
+          <h2 className="text-4xl sm:text-3xl lg:text-4xl  text-foreground font-inter font-semibold mb-4">
             Featured case study
           </h2>
-          <p className="text-base sm:text-lg text-gray-600 max-w-2xl">
+          <p className="text-base sm:text-lg text-muted-foreground max-w-2xl">
             Explore a selection of our featured case study to see how we&apos;ve helped businesses overcome challenges and reach their full potential.
           </p>
         </div>
@@ -26,9 +26,9 @@ export default function CaseStudies() {
             sizes="(max-width: 768px) 100vw, 100vw"
           />
           {/* White overlay at bottom - centered */}
-          <div className="absolute bottom-4 left-4 right-4 bg-white px-6 py-5 rounded-md shadow-sm">
-            <p className="text-xs text-gray-500 mb-2 bg-gray-100 px-2 py-1 rounded-lg w-fit">Financial</p>
-            <h4 className="text-xl lg:text-2xl font-medium text-black">
+          <div className="absolute bottom-4 left-4 right-4 bg-background px-6 py-5 rounded-md shadow-sm">
+            <p className="text-xs text-muted-foreground mb-2 bg-muted px-2 py-1 rounded-lg w-fit">Financial</p>
+            <h4 className="text-xl lg:text-2xl font-medium text-foreground">
               Market entry strategy for a fintech startup
             </h4>
           </div>
@@ -36,8 +36,8 @@ export default function CaseStudies() {
         
         {/* Footer Section */}
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
-          <p className="text-sm text-gray-500">Recent case studies</p>
-          <a href="#" className="text-sm text-gray-500 hover:text-gray-700 flex items-center gap-1 group border-b-2 border-gray-500 hover:border-gray-700 pb-1">
+          <p className="text-sm text-muted-foreground">Recent case studies</p>
+          <a href="#" className="text-sm text-muted-foreground hover:text-foreground flex items-center gap-1 group border-b-2 border-muted-foreground hover:border-foreground pb-1">
             Let&apos;s work together
             <svg 
               width="10" 
