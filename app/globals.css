@@ -132,3 +132,44 @@ body {
   animation: scale var(--duration-normal) var(--ease-out);
 }
 
+/* Button Text Slide Animation */
+.button-text-container {
+  position: relative;
+  overflow: hidden;
+  display: inline-block;
+  height: 1.2em;
+  vertical-align: middle;
+}
+
+.button-text {
+  display: block;
+  transition: transform 0.4s var(--ease-out), opacity 0.4s var(--ease-out), filter 0.4s var(--ease-out);
+  transform: translateY(0);
+  opacity: 1;
+  filter: blur(0px);
+}
+
+.button-text-hover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: block;
+  transition: transform 0.4s var(--ease-out), opacity 0.4s var(--ease-out), filter 0.4s var(--ease-out);
+  transform: translateY(100%);
+  opacity: 0;
+  filter: blur(4px);
+}
+
+button.group:hover .button-text {
+  transform: translateY(-100%);
+  opacity: 0;
+  filter: blur(4px);
+}
+
+button.group:hover .button-text-hover {
+  transform: translateY(0);
+  opacity: 1;
+  filter: blur(0px);
+}
+

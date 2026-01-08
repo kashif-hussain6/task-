@@ -3,6 +3,7 @@
 import { motion } from 'framer-motion'
 import Image from 'next/image'
 import Container from './Container'
+import Button from './Button'
 
 export default function Hero() {
   return (
@@ -28,13 +29,14 @@ export default function Hero() {
             </p>
             
             {/* CTA Button */}
-            <motion.button
-              whileHover={{ scale: 1.02 }}
-              whileTap={{ scale: 0.98 }}
-              className="bg-primary text-primary-foreground px-10 py-5 rounded-lg text-base font-medium transition-all"
+            <Button 
+              variant="primary" 
+              size="lg" 
+              animated
+              className="px-10 py-5"
             >
               See all case studies
-            </motion.button>
+            </Button>
 
             {/* Awards and Location Section - Side by Side */}
             <div className="pt-32 lg:pt-52 flex flex-col sm:flex-row gap-8 sm:gap-12 items-start justify-start min-h-[200px] lg:min-h-[250px]">

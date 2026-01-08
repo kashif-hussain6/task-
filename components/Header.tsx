@@ -2,6 +2,7 @@
 
 import { motion } from 'framer-motion'
 import Container from './Container'
+import Button from './Button'
 import { navigationLinks } from '@/lib/data/navigation'
 import { SITE_CONFIG } from '@/lib/constants'
 
@@ -83,13 +84,14 @@ export default function Header() {
         {/* Right side - Phone and CTA */}
         <div className="flex items-center gap-4 lg:gap-6 z-10">
           <span className="text-foreground text-sm lg:text-base">{SITE_CONFIG.phoneDisplay}</span>
-          <motion.button
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-            className="bg-primary text-primary-foreground px-4 lg:px-6 py-2 rounded-lg text-sm lg:text-base whitespace-nowrap"
+          <Button 
+            variant="primary" 
+            size="sm" 
+            animated
+            className="lg:px-6 lg:text-base"
           >
             Contact now
-          </motion.button>
+          </Button>
         </div>
       </Container>
     </motion.header>

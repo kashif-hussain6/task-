@@ -3,6 +3,7 @@
 import { useState, useRef } from 'react'
 import Image from 'next/image'
 import Container from './Container'
+import Button from './Button'
 
 export default function DrivenByInsight() {
   const [isPlaying, setIsPlaying] = useState(false)
@@ -42,9 +43,9 @@ export default function DrivenByInsight() {
               </p>
               
               {/* CTA Button */}
-              <button className="bg-primary text-primary-foreground px-8 py-4 rounded-lg text-base font-medium transition-all hover:opacity-90">
+              <Button variant="primary" size="lg" className="hover:opacity-90">
                 More about us
-              </button>
+              </Button>
             </div>
 
             {/* Video Player - At bottom of section */}

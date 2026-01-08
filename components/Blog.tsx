@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Container from './Container'
+import Button from './Button'
 import { blogPosts } from '@/lib/data/blog'
 
 export default function Blog() {
@@ -17,9 +18,9 @@ export default function Blog() {
               Our blog delivers fresh perspectives on business growth, innovation, leadership, and operational efficiency.
             </p>
           </div>
-          <button className="bg-dark text-dark-foreground px-6 py-3 rounded-lg text-sm font-medium hover:bg-dark-hover transition-colors whitespace-nowrap">
+          <Button variant="dark" size="md">
             See all blog
-          </button>
+          </Button>
         </div>
         
         {/* Blog Posts Grid - 2x2 */}

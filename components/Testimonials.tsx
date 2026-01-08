@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Container from './Container'
+import Button from './Button'
 
 export default function Testimonials() {
   return (
@@ -60,12 +61,19 @@ export default function Testimonials() {
             />
             {/* Watch a review button overlay */}
             <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2">
-              <button className="bg-background border-2 border-primary px-4 py-2 rounded-lg flex items-center gap-2 text-sm font-medium hover:bg-secondary transition-colors">
-                <span>Watch a review</span>
-                <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
-                  <path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z" />
-                </svg>
-              </button>
+              <Button 
+                variant="outline" 
+                size="sm"
+                icon={
+                  <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z" />
+                  </svg>
+                }
+                iconPosition="right"
+                className="bg-background"
+              >
+                Watch a review
+              </Button>
             </div>
           </div>
 
@@ -97,9 +105,9 @@ export default function Testimonials() {
           <p className="text-sm sm:text-base text-foreground text-center sm:text-left">
             Let&apos;s discuss your business goals — schedule your 20-minute consultation now.
           </p>
-          <button className="bg-background border-2 border-primary text-foreground px-6 py-2 rounded-lg text-sm font-medium hover:bg-secondary transition-colors whitespace-nowrap">
+          <Button variant="outline" size="sm" className="bg-background">
             Let&apos;s talk
-          </button>
+          </Button>
         </div>
       </Container>
     </section>

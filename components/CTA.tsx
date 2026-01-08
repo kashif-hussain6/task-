@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Container from './Container'
+import Button from './Button'
 
 export default function CTA() {
   return (
@@ -39,9 +40,9 @@ export default function CTA() {
             />
             {/* Get started now button overlay */}
             <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
-              <button className="bg-background px-6 py-3 rounded-lg text-base font-medium text-foreground hover:bg-secondary transition-colors shadow-lg">
+              <Button variant="ghost" size="md" className="bg-background shadow-lg">
                 Get started now
-              </button>
+              </Button>
             </div>
           </div>
         </div>

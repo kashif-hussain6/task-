@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import Image from 'next/image'
 import Container from './Container'
+import Button from './Button'
 import { faqs } from '@/lib/data/faqs'
 
 export default function FAQs() {
@@ -64,9 +65,9 @@ export default function FAQs() {
                           <p className="text-sm text-muted-foreground">
                             {faq.stat.label} <span className="font-bold text-foreground">{faq.stat.value}</span>
                           </p>
-                          <button className="bg-primary text-primary-foreground px-6 py-2 rounded-lg text-sm font-medium hover:bg-primary-hover transition-colors whitespace-nowrap ml-4">
+                          <Button variant="primary" size="sm" className="ml-4">
                             See detail
-                          </button>
+                          </Button>
                         </div>
                       </div>
 
@@ -90,9 +91,9 @@ export default function FAQs() {
         
         {/* Footer Button */}
         <div className="mt-8">
-          <button className="w-full bg-primary text-primary-foreground px-8 py-4 rounded-lg text-base font-medium hover:bg-primary-hover transition-colors">
+          <Button variant="primary" size="lg" className="w-full">
             View all case studies
-          </button>
+          </Button>
         </div>
       </Container>
     </section>
